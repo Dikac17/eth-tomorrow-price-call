@@ -1,8 +1,8 @@
 # ETH Tomorrow: Sharpest Price Call Wins $3
 
-[![make.fun](https://make.fun/badge/competition/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0)
-[![make.fun](https://make.fun/badge/entrant/dikaci)](https://make.fun/u/dikaci)
-[![make.fun](https://make.fun/badge/entry/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0)
+[![make.fun · u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0](https://make.fun/badge/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0.svg)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0)
+[![rank](https://make.fun/badge/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0/Dikac17/eth-tomorrow-price-call/rank.svg)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0)
+[![reward](https://make.fun/badge/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0/Dikac17/eth-tomorrow-price-call/reward.svg)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0)
 
 Entry for the make.fun bounty **ETH Tomorrow: Sharpest Price Call Wins $3** — a short, sharp ETH forecast for the next day: one price call, the thesis behind it, and the level at which the idea is wrong.
 
